@@ -118,7 +118,4 @@ data.sort((a, b) => a.NRR - b.NRR)
 * Ensure API is reachable before running the app
 * Handle loading or error states (optional enhancement)
 
----
 
-Nutan Magar
-MCA Student
